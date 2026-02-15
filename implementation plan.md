@@ -475,3 +475,4 @@ graph TD
 | 9 | Run training → verify graphs generated + metrics enhanced |
 | 10 | Schedule meeting → verify Google Meet link generated |
 | 11 | Hit `/api/health/db` → verify all tables + connections OK |
+
